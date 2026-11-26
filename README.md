@@ -30,6 +30,7 @@ I specialize in building high-quality tools that combine:
 - ⚙️ Deep automation & desktop applications  
 - 🎮 Game tooling, bots and community utilities  
 - 🖥️ Modern Windows applications with strong UX  
+- 🌐 Web tools for education & content creators  
 
 My mission is clear:  
 **Take OpenTibia development to the next level** by fusing classic mapping workflows with modern AI, while always respecting official assets and engine compatibility.
@@ -47,7 +48,7 @@ My mission is clear:
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
@@ -57,12 +58,13 @@ My mission is clear:
 ![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Platforms & Systems
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ### Specialized Skills
 ![Pixel Art](https://img.shields.io/badge/Pixel_Art-FF6B6B?style=for-the-badge&logo=image&logoColor=white)
@@ -76,6 +78,7 @@ My mission is clear:
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
 
 ---
 
@@ -89,6 +92,9 @@ My mission is clear:
 | **[agente_rme](https://github.com/ricker72/agente_rme)** | Core multi-agent AI engine that generates real OpenTibia maps using only official assets. | Python · Agents · OTBM | 🟢 Active |
 | **[LegacyX Editor](https://github.com/ricker72/LegacyX-Editor)** | Next-generation map editor for Tibia 10.98. Full RME parity + Ingame Simulation, God Mode, AreaGen, Live Collaboration, NPC Maker & Spell Creator. | C# · .NET 10 · D3D11 | 🟢 Active |
 | **[NPC Maker Pro](https://github.com/ricker72/Npc-Maker)** | Modern desktop NPC editor for Canary / CrystalServer (12+). Outfits, mounts, dialogue trees, shops and AI-assisted scripting. | Electron · React · TS | 🟢 Active |
+| **[SlideDownloader](https://github.com/ricker72/slidedownloader)** | Web app to download SlideShare presentations as PPTX/PDF/DOCX. Responsive, multilingual + AI prompt assistant. | Node.js · Express · Vercel | 🟢 Active |
+| **[SzVideo](https://github.com/ricker72/Szvideo)** | Local video editor with authorship protection layer, NoBlur patch (no re-encode) and TikTok Studio tools. | Electron · FFmpeg · JS | 🟢 Active |
+| **[Epson Adjustment Program](https://github.com/ricker72/Epson-Adjustment-Program)** | Professional Epson Waste Ink Pad Counter reset tool (L1210 · L3210 · L3250 · L3251 · L3260 · L5290). Win 8/10/11 + USB Doctor. | PowerShell · Python | 🟢 Active |
 
 </div>
 
@@ -120,6 +126,7 @@ My mission is clear:
 - Creator of production desktop applications (WinForms · Electron · Qt)
 - Automation engineer & Android tooling developer
 - Backend systems & API integration specialist
+- Web tools for education and content creators
 - Active contributor to the OpenTibia community
 
 ---
@@ -153,7 +160,9 @@ My mission is clear:
 |:----------:|:------:|
 | RME Alpha AI & Core Agent (`agente_rme`) | 🔥 Active Development |
 | LegacyX Editor (Simulation · Live Collab · AI) | 🔥 Active Development |
-| NPC Maker Pro improvements | ⚡ Ongoing |
+| SlideDownloader + SliderGo Share improvements | ⚡ Ongoing |
+| SzVideo (NoBlur + TikTok tools) | ⚡ Ongoing |
+| Epson Adjustment Program v2.x | ⚡ Ongoing |
 | Advanced AI for OpenTibia content generation | 🔬 Research |
 | Procedural content systems | 🔬 Research |
 | Community automation tools | ⚙️ Continuous |
