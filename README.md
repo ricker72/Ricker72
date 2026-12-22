@@ -120,7 +120,7 @@ My work blends engineering with practical product thinking: reliable core system
 
 <div align="center">
 
-![Contribution snake animation](https://raw.githubusercontent.com/ricker72/Ricker72/output/github-contribution-grid-snake.svg)
+![Contribution snake animation](https://raw.githubusercontent.com/ricker72/Ricker72/main/profile-assets/github-contribution-grid-snake.svg)
 
 </div>
 
